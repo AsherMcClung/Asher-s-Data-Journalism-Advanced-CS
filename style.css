@@ -1,0 +1,113 @@
+:root {
+    --c1: #D8DBE2;
+    --c2: #A9BCD0;
+    --c3: #58A4B0;
+    --c4: #373F51;
+    --c5: #1B1B1E;
+}
+body {
+  background-color: var(--c2);
+  font-family: 'Josefin Sans', sans-serif;
+  line-height: 1.6;
+  color: var(--c4);
+  animation: fadeIn 1s ease-in;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+h1 {
+  color: var(--c5);
+  text-align: center;
+  text-shadow: 2px 2px #58A4B0;
+  text-decoration: underline;
+  font-weight: 900;
+}
+h2 {
+  color: var(--c5);
+  text-shadow: 2px 2px #58A4B0;
+}
+
+#header {
+  font-size: 2rem;
+  text-align: center;
+}
+.forty {
+  height: 298px;
+  transition: height 2s, margin 2s;
+  margin: auto;
+  border-color: var(--c5);
+  border-style: solid;
+  margin: 50px 0;
+  display: block;
+
+}
+.forty:hover {
+  height: 400px;
+  transition: height 0.5s, margin 0.5s;
+  margin: 0;
+}
+.bench {
+  height: 400px;
+  transition: height 2s, margin 2s;
+  margin: auto;
+  border-color: var(--c5);
+  border-style: solid;
+  margin: 50px 0;
+  display: block;
+
+}
+.bench:hover {
+  height: 600px;
+  transition: height 0.5s, margin 0.5s;
+  margin: 0;
+}
+.small {
+  height: 200px;
+  transition: height 2s, margin 2s;
+  margin: auto;
+  border-color: var(--c5);
+  border-style: solid;
+  margin: 50px 0;
+  display: block;
+}
+.small:hover {
+  height: 300px;
+  transition: height 0.5s, margin 0.5s;
+  margin: 0;
+}
+
+button {
+  background-color: #FF0000;
+  color: var(--c5);
+ 
+  border: 6px solid black;  
+  border-radius: 50%; 
+  width: 100px;
+  height: 100px;
+  font-size: 1.6rem;
+  font-family: 'Josefin Sans', sans-serif;
+  cursor: pointer;  
+}
+#button1 {
+  margin-right: 15px;
+}
+#button2 {
+  margin-right: 60px;
+}
+button:hover {
+  background-color: #32CD32;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+nav {
+  display: flex;
+  justify-content: first;
+  background-color: var(--c4);
+  margin: 0px;
+  padding: 15px;
+  color: var(--c1)
+
+}
